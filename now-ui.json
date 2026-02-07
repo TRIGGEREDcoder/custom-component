@@ -1,0 +1,53 @@
+{
+  "components": {
+    "x-1781484-attachmen-x": {
+      "innerComponents": [],
+      "uiBuilder": {
+        "associatedTypes": [
+          "global.core",
+          "global.landing-page"
+        ],
+        "label": "My Component",
+        "tileIcon": "./tile-icon/generic-tile-icon.svg",
+        "description": "Custom attachment component with selection count",
+        "category": "primitives"
+      },
+      "actions": [
+        {
+          "name": "SEND_MESSAGE",
+          "description": "Will send message in current language",
+          "label": "Send message",
+          "payload": [
+            {
+              "name": "value",
+              "label": "Value",
+              "description": "Description",
+              "defaultValue": false
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "table",
+          "label": "Table",
+          "readOnly": false,
+          "required": true,
+          "defaultValue": "incident",
+          "fieldType": "string",
+          "description": "Table Name"
+        },
+        {
+          "name": "sysId",
+          "label": "Sys ID",
+          "readOnly": false,
+          "required": true,
+          "defaultValue": "",
+          "fieldType": "string",
+          "description": "Sys Id"
+        }
+      ]
+    }
+  },
+  "scopeName": "x_1781484_attach_0"
+}
