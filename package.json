@@ -14,6 +14,11 @@
   },
   "module": "src/index.js",
   "dependencies": {
+    "@servicenow/now-button": "^19.8.2-ecd",
+    "@servicenow/now-checkbox": "^19.8.2-ecd",
+    "@servicenow/now-icon": "^19.8.2-ecd",
+    "@servicenow/now-input": "^19.8.2-ecd",
+    "@servicenow/now-typeahead": "^19.8.2-ecd",
     "@servicenow/sass-kit": "latest",
     "@servicenow/ui-core": "24.1.1",
     "@servicenow/ui-effect-http": "24.1.1",

@@ -1,30 +1,37 @@
 {
   "components": {
     "x-1781484-attachmen-x": {
-      "innerComponents": [],
+      "innerComponents": [
+        "now-button",
+        "now-checkbox",
+        "now-icon",
+        "now-typeahead",
+        "now-button-icon",
+        "now-input",
+        "now-dropdown"
+      ],
       "uiBuilder": {
         "associatedTypes": [
           "global.core",
           "global.landing-page"
         ],
-        "label": "My Component",
-        "tileIcon": "./tile-icon/generic-tile-icon.svg",
-        "description": "Custom attachment component with selection count",
+        "label": "Custom Attachment",
+        "tileIcon": "./tile-icon/attachment-svgrepo-com.svg",
+        "description": "Custom attachment component",
         "category": "primitives"
       },
       "actions": [
         {
-          "name": "SEND_MESSAGE",
-          "description": "Will send message in current language",
-          "label": "Send message",
-          "payload": [
-            {
-              "name": "value",
-              "label": "Value",
-              "description": "Description",
-              "defaultValue": false
-            }
-          ]
+          "name": "CUSTOM_ACTION",
+          "description": "For Custom Action",
+          "label": "Custom Action",
+          "payload": []
+        },
+        {
+          "name": "SELECTED_FILE",
+          "description": "Selected file in sysids",
+          "label": "File selected",
+          "payload": []
         }
       ],
       "properties": [

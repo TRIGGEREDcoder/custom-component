@@ -1,37 +1,110 @@
-.wrapper {
-	padding: 12px;
+// .wrapper {
+// 	padding: 12px;
+// }
+
+// .input-row {
+// 	display: flex;
+// 	flex-direction: column;
+// 	margin-bottom: 8px;
+// }
+
+// input {
+// 	padding: 6px;
+// }
+
+// button {
+// 	margin-top: 8px;
+// 	padding: 6px 12px;
+// 	cursor: pointer;
+// }
+
+// .attachment-list {
+// 	margin-top: 12px;
+// 	list-style: none;
+// 	padding: 0;
+// }
+
+// .attachment-row {
+// 	display: flex;
+// 	align-items: center;
+// 	gap: 8px;
+// 	padding: 4px 0;
+// }
+
+// .error {
+// 	color: red;
+// 	margin-top: 8px;
+// }
+.attachment-container {
+    background-color: #fcefff; // The light pink background from your image
+    padding: 16px;
+    font-family: "Source Sans Pro", sans-serif;
 }
 
-.input-row {
-	display: flex;
-	flex-direction: column;
-	margin-bottom: 8px;
+.header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    h2 { margin: 0; font-size: 24px; color: #425061; }
 }
 
-input {
-	padding: 6px;
+.attachment-card {
+    background: white;
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    
+    .attachment-content {
+        display: flex;
+        flex: 1;
+        align-items: center;
+        margin-left: 12px;
+    }
 }
 
-button {
-	margin-top: 8px;
-	padding: 6px 12px;
-	cursor: pointer;
+.attachment-details {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin-left: 12px;
+    
+    .file-name { font-weight: 600; color: #343d47; font-size: 16px; }
+    .file-size { color: #657280; font-size: 12px; }
 }
-
-.attachment-list {
-	margin-top: 12px;
-	list-style: none;
-	padding: 0;
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;   /* pushes actions to the right */
 }
-
-.attachment-row {
-	display: flex;
-	align-items: center;
-	gap: 8px;
-	padding: 4px 0;
+.footer-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;   /* pushes actions to the right */
 }
+.no-attachments-message {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    color: #666;
+    border: 1px dashed #ccc;
+    border-radius: 4px;
+    margin: 20px 0;
 
-.error {
-	color: red;
-	margin-top: 8px;
+    now-icon {
+        margin-bottom: 12px;
+        opacity: 0.5;
+    }
+
+    p {
+        font-size: 1.1rem;
+        margin: 0;
+    }
 }
